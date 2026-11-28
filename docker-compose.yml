@@ -33,7 +33,7 @@ services:
       retries: 3
 
   db:
-    image: mariadb:13.0
+    image: mariadb:13.1
     container_name: db
     restart: unless-stopped
     environment:
