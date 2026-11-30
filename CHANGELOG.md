@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/vergissberlin/railwayapp-typo3/compare/v0.2.1...v0.2.2) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update mariadb docker tag to v13.1 ([#15](https://github.com/vergissberlin/railwayapp-typo3/issues/15)) ([8e14eed](https://github.com/vergissberlin/railwayapp-typo3/commit/8e14eede2b339a63557d2d6860b99645b2001d3f))
+
 ## [0.2.1](https://github.com/vergissberlin/railwayapp-typo3/compare/v0.2.0...v0.2.1) (2026-10-28)
 
 
